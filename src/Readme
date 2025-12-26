@@ -1,0 +1,23 @@
+** At first i create a folder and inatall vite 
+** After install the react folder structure i create a component folder and a pages folder 
+** Fater that i creat e Calculation file inside the pages and do all the work there and import it on the App page to shwo the ui 
+
+
+
+     Main part of the work 
+
+** Here i use 3 usestate to hold the data one for the iput one for show the first table and third for show the last and final calculation of the matrix value
+** i create 3 Functions 
+
+    1.handleChange: to access the changes of the input fuild 
+
+    2.handleSubmit: This is the main submit function here i preventDefault  to stop a form from its default submission behavior ,, 
+     then check the validation that no input is empty,,
+     then show the table 
+     and hide the last table   
+
+     3. showMatrix : i create this fumction to show teh last table 
+
+
+** Then inside the return i create a spmle UI and make the matrix calculation according to the user input 
+
